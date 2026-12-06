@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://claudeee.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://claudeee.com/?view=shop</loc><priority>0.9</priority></url>
+  <url><loc>https://claudeee.com/?view=shop&amp;dept=Men</loc><priority>0.8</priority></url>
+  <url><loc>https://claudeee.com/?view=shop&amp;dept=Women</loc><priority>0.8</priority></url>
+  <url><loc>https://claudeee.com/?view=shop&amp;dept=Kids</loc><priority>0.8</priority></url>
+  <url><loc>https://claudeee.com/?view=shop&amp;dept=Sports</loc><priority>0.8</priority></url>
+</urlset>
